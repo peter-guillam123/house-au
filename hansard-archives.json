@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "rolling": {
     "url": "hansard-rolling.json",
-    "from": "2026-11-01",
-    "to": "2026-12-31",
+    "from": "2026-11-02",
+    "to": "2027-01-01",
     "count": 3633
   },
   "shards": [
@@ -134,16 +134,11 @@
       "compressed": true
     },
     {
-      "url": "hansard-2024-10.json",
+      "url": "hansard-2024-Q4.json.gz",
       "from": "2024-10-01",
-      "to": "2024-10-31",
-      "count": 1721
-    },
-    {
-      "url": "hansard-2024-11.json",
-      "from": "2024-11-01",
-      "to": "2024-11-30",
-      "count": 6718
+      "to": "2024-12-31",
+      "count": 8439,
+      "compressed": true
     },
     {
       "url": "hansard-2025-02.json",
@@ -240,6 +235,18 @@
       "from": "2026-09-01",
       "to": "2026-09-30",
       "count": 4530
+    },
+    {
+      "url": "hansard-2026-10.json",
+      "from": "2026-10-01",
+      "to": "2026-10-31",
+      "count": 3428
+    },
+    {
+      "url": "hansard-2026-11.json",
+      "from": "2026-11-01",
+      "to": "2026-11-30",
+      "count": 3633
     }
   ]
 }
